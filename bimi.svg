@@ -1,12 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      version="1.2"
-     baseProfile="tiny-ps"
+     baseProfile="tiny"
      viewBox="0 0 256 256">
-  <title>FSI LAB</title>
-  <desc>FSI LAB BIMI Logo</desc>
 
   <path fill="#4F46E5"
-        d="M128 0 C57.3 0 0 57.3 0 128
+        d="M128 0
+           C57.3 0 0 57.3 0 128
            C0 198.7 57.3 256 128 256
            C198.7 256 256 198.7 256 128
            C256 57.3 198.7 0 128 0 Z"/>
@@ -24,4 +23,5 @@
 
   <path fill="#FFFFFF"
         d="M200 72 H220 V198 H200 Z"/>
+
 </svg>
