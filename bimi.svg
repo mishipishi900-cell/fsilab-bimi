@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     version="1.2"
+     baseProfile="tiny-ps"
+     viewBox="0 0 256 256">
+  <title>FSI LAB</title>
+  <desc>FSI LAB BIMI Logo</desc>
+
+  <path fill="#4F46E5"
+        d="M128 0 C57.3 0 0 57.3 0 128
+           C0 198.7 57.3 256 128 256
+           C198.7 256 256 198.7 256 128
+           C256 57.3 198.7 0 128 0 Z"/>
+
+  <path fill="#FFFFFF"
+        d="M78 72 H138 V90 H98 V110 H132 V128 H98 V170 H78 Z"/>
+
+  <path fill="#FFFFFF"
+        d="M148 72 H188 V90 H168 V108 H188
+           C198 108 198 146 168 146
+           H148 C138 146 138 180 168 180
+           H188 V198 H148
+           C118 198 118 162 148 162
+           H168 C178 162 178 128 148 128 Z"/>
+
+  <path fill="#FFFFFF"
+        d="M200 72 H220 V198 H200 Z"/>
+</svg>
